@@ -1,0 +1,139 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="B1162CB1-C15C-DE1B-370F-71E344F53354" name="Gol">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 21:02:15 UTC</createdTime>
+<generatorID>CB94F0EF-CF3F-0103-A160-51D9A40C4E05</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="idGol" id="8AB3EAB9-1A05-5075-CA5F-E076AD18375B">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 21:02:15 UTC</createdTime>
+<generatorID>571B7FA6-BC67-15A4-4106-240484184EB7</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="idEncuentro" id="23DFA5F7-A15B-7EFC-5FCB-AD0B0E15C493">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 21:13:03 UTC</createdTime>
+<generatorID>5F892FD5-14F1-5600-5C33-2CC9231E6144</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="874FDE87-CF6A-9A48-DC36-1B694C853EAC" referredColumn="C787E303-0682-B924-0F00-D3CB1F2CDB65"/>
+</associations>
+</Column>
+<Column name="idJugador" id="F2987034-88C8-F1B3-8321-1F3A69DC16B1">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 21:02:15 UTC</createdTime>
+<generatorID>FF149B4A-82C3-5AED-F124-3CAFD54AC046</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D1D4389B-66BB-8143-7DDA-2DCB24C62585" referredColumn="0EFDDC46-8117-30A2-B004-B00012363525"/>
+</associations>
+</Column>
+<Column name="minuto" id="8DAA52E2-F652-A6E8-6F5D-501EDDAB847F">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 21:02:15 UTC</createdTime>
+<generatorID>6D0F74B4-3BDC-763D-5B11-263DDDE695A1</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dePenal" id="5C3DDE4A-F365-352A-A4A6-B7699A7D4AD4">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 21:02:15 UTC</createdTime>
+<generatorID>E0970558-F565-EB6A-2EEA-B5B5CCB62792</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT034</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="idModoGol" id="24047281-A396-47DA-5116-AF49E9D90A1F">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 21:02:15 UTC</createdTime>
+<generatorID>C6433C4E-1A73-D5C0-F23F-1F790AB2BB6B</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="898ECA55-0329-D8A6-1261-1862125EE5E7" referredColumn="1DBA4118-CB24-6BEC-5E95-45B5BA534F68"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="748BD608-F9EA-8414-8C93-95D5EDEBD08A" name="Gol_PK">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 21:02:15 UTC</createdTime>
+<generatorID>38027A73-C8F8-C9A9-EAA6-F6AAAEF06BF2</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8AB3EAB9-1A05-5075-CA5F-E076AD18375B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F3B512D2-37DC-ABA1-3B53-39122D6F8039" name="Gol_Jugador_FK">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 21:02:15 UTC</createdTime>
+<generatorID>92085680-80C8-6D86-B54F-A1EDFF8087E0</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F2987034-88C8-F1B3-8321-1F3A69DC16B1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7671FF49-DC13-837A-EDB9-4A6E8439F062" name="Gol_ModoGol_FK">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 21:02:15 UTC</createdTime>
+<generatorID>BCC17F27-2892-8A28-FB95-E3CDC73EE677</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="24047281-A396-47DA-5116-AF49E9D90A1F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B8DD5CC1-A3D5-2447-8A7F-411E8FE44AB3" name="Gol_Encuentro_FK">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 21:13:03 UTC</createdTime>
+<generatorID>21FC00AF-31C4-E50B-0348-ADE92FD86D76</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="23DFA5F7-A15B-7EFC-5FCB-AD0B0E15C493"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

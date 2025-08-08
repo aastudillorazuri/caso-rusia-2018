@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="874FDE87-CF6A-9A48-DC36-1B694C853EAC" containerWithKeyObject="B1162CB1-C15C-DE1B-370F-71E344F53354" localFKIndex="B8DD5CC1-A3D5-2447-8A7F-411E8FE44AB3" name="Gol_Encuentro_FK">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 21:13:03 UTC</createdTime>
+<generatorID>21FC00AF-31C4-E50B-0348-ADE92FD86D76</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<referredTableLongName>Encuentro</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>C2883231-F61D-6D7B-2558-2B11D5E0B04F</referredTableID>
+<keyObject>08040696-5A7B-ED68-79EE-F1A32BB2D57D</keyObject>
+<referredKeyID>08040696-5A7B-ED68-79EE-F1A32BB2D57D</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>idEncuentro</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

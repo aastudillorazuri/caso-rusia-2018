@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="2BB0913B-0FA7-AE49-D0C5-60C6C4FB75C8" containerWithKeyObject="C2883231-F61D-6D7B-2558-2B11D5E0B04F" localFKIndex="7142E4C6-EB82-1A44-A6F9-AD4A2E7D05AE" name="Encuentro_Arbitro_FK">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 21:02:15 UTC</createdTime>
+<generatorID>00C55ED4-12A9-D60E-243C-38CC41B45498</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<referredTableLongName>Arbitro</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>462382F0-382C-4909-9218-BBFB6E177AD8</referredTableID>
+<keyObject>1F05FCE2-F0FC-749A-7B9C-654A2CD6E305</keyObject>
+<referredKeyID>1F05FCE2-F0FC-749A-7B9C-654A2CD6E305</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>idArbitro</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

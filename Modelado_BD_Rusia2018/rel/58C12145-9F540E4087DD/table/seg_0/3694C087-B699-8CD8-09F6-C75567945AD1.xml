@@ -1,0 +1,73 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3694C087-B699-8CD8-09F6-C75567945AD1" name="Tecnico">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:54:33 UTC</createdTime>
+<generatorID>BB4D7D8F-5F24-F2ED-FABA-965E38F36EF9</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="idTecnico" id="74CB26FE-1778-0972-0373-B241BF12386C">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:54:33 UTC</createdTime>
+<generatorID>D43DA2AA-6E53-92A0-CB2D-1CAB9E078FA6</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nomTecnico" id="24C7721F-EC20-8B46-6FFE-5D6B9570F8DE">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:54:33 UTC</createdTime>
+<generatorID>5F434D2A-7FD5-CDC6-0E82-B5E2E782BC74</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nacionalidad" id="26A8D566-54EA-A6C9-5550-604A2699443F">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:54:33 UTC</createdTime>
+<generatorID>1B7061E6-1637-DC38-F5F4-E83B4F7CCAFD</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fechaNacimiento" id="12091F60-BBC3-9AEB-4872-923440D7095D">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:54:33 UTC</createdTime>
+<generatorID>35D8724A-0A75-1CB7-C252-4610C7F9502C</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="119891E8-3BC9-CE2A-574E-AFAE06E4C0C8" name="Tecnico_PK">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:54:33 UTC</createdTime>
+<generatorID>5D73BC04-AE28-2209-883C-F336DC0B352A</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="74CB26FE-1778-0972-0373-B241BF12386C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

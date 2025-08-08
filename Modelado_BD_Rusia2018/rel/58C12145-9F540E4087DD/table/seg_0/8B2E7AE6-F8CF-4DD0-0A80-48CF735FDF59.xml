@@ -1,0 +1,49 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="8B2E7AE6-F8CF-4DD0-0A80-48CF735FDF59" name="Confederacion">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:54:33 UTC</createdTime>
+<generatorID>4E5914F5-709B-C2CB-2874-D30C815E8B65</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="idConfederacion" id="DC957D36-C3A0-41FE-C004-D7783E533B75">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:54:33 UTC</createdTime>
+<generatorID>C5EDA9D2-2519-F0FD-3CFD-7906AB9F34BE</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="descripcion" id="E03BC824-2CFB-B69A-6099-CBA6BF6A4B9E">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:54:33 UTC</createdTime>
+<generatorID>7BEC5005-1825-3CED-DEBA-3863A7AD1407</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F0DEF3C2-F6B9-D2E5-D00F-151D94FA413D" name="Confederacion_PK">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:54:33 UTC</createdTime>
+<generatorID>376D1BA5-E747-B387-1D8F-1B23E5977AA3</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DC957D36-C3A0-41FE-C004-D7783E533B75"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

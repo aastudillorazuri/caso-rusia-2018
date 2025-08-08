@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="B50843A7-C88E-A5AA-F15F-6741AC5CDB49" containerWithKeyObject="778154F5-708B-E121-A741-CD437C218CE4" localFKIndex="1E6D9E34-B659-4583-8431-87B7769ECF54" name="Jugador_Pais_FK">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:54:33 UTC</createdTime>
+<generatorID>BA4C88D2-ED58-19E9-12F8-5A81B5166F6D</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<referredTableLongName>Pais</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>33FDBED1-2B5D-9BF9-4B02-00E6D08F5150</referredTableID>
+<keyObject>755B7BF0-F102-0D1A-9FBD-D2723205D769</keyObject>
+<referredKeyID>755B7BF0-F102-0D1A-9FBD-D2723205D769</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>idPais</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

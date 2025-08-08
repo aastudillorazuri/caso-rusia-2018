@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_8" directorySegmentName="seg_0" id="B7861360-FA10-E691-F943-106926711764">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:21:41 UTC</createdTime>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<engineerTo>
+<item key="58C12145-4AF1-78D3-2D00-9F540E4087DD" value="true"/>
+</engineerTo>
+<sourcePk>E5F9D600-973E-60EF-6F63-1723AB8867DE</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>3137CB1E-7BE1-C608-C143-86F723C23796</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>D1F7C39F-0926-C5EC-5A09-09BDCBA31CA8</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

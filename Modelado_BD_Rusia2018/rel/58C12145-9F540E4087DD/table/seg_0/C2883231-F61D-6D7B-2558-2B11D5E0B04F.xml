@@ -1,0 +1,224 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C2883231-F61D-6D7B-2558-2B11D5E0B04F" name="Encuentro">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:54:33 UTC</createdTime>
+<generatorID>488636D2-36BC-43F6-30DD-0CF26C8FBEC5</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="idEncuentro" id="C787E303-0682-B924-0F00-D3CB1F2CDB65">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:54:33 UTC</createdTime>
+<generatorID>0027E9C2-6A04-1AE5-1C48-F1A98678682E</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha" id="4D6B3CE4-47ED-CE61-DEC9-8F85495B011C">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:54:33 UTC</createdTime>
+<generatorID>4A7B0F22-669F-987A-09CC-91B818149BA4</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="idPaisL" id="6A96B436-4BBA-17C2-7F28-E9917D4D0A53">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:54:33 UTC</createdTime>
+<generatorID>464ECC8A-5251-B564-CA09-3FD7EACF5840</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="27C86721-A580-A10B-52DC-09109C038D01" referredColumn="6C948F6E-1514-4B07-99C2-B6EB7CA27457"/>
+</associations>
+</Column>
+<Column name="golesPaisL" id="B51D74E5-D588-68F2-5CC6-4CF3DFD6BB74">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:54:33 UTC</createdTime>
+<generatorID>BEB6FC3A-DED0-24A7-556B-D729F0B63A1D</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="idPaisV" id="4679548C-47AF-B476-A914-ECC4133C2F90">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:54:33 UTC</createdTime>
+<generatorID>6BAF0F0A-5E71-86E6-EEEE-6915257444B7</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="253D1D9E-1BA8-07EF-E83D-1C23D6C83A69" referredColumn="6C948F6E-1514-4B07-99C2-B6EB7CA27457"/>
+</associations>
+</Column>
+<Column name="golesPaisV" id="10F8AA29-75F6-70B0-9326-6BB2BE9C1026">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:54:33 UTC</createdTime>
+<generatorID>BC311A22-0E01-D6C5-4092-5DF6FC82C637</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Estadio_idEstadio" id="81779927-B2A6-1511-1B0B-C32C0B23643B">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:54:33 UTC</createdTime>
+<generatorID>77E44C0D-27A5-C8F2-A91F-A11FA5971314</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="CAD2ECF1-9EFC-A2CC-469E-8DA31BD61A02" referredColumn="AEF68334-58E3-19AA-FF71-4169CC2F4104"/>
+</associations>
+</Column>
+<Column name="Fase_idFase" id="D3B276A9-782B-4CCA-AADB-AD880518117E">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 21:02:15 UTC</createdTime>
+<generatorID>E48C5ABF-496F-7813-2C22-0E3FF15640EC</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2D988AE1-5C25-7F10-A6B8-E348CFFFCD73" referredColumn="7F77105C-DF60-7724-2D12-E174FDDDA53A"/>
+</associations>
+</Column>
+<Column name="Arbitro_idArbitro" id="5041ABC3-79D8-5A34-8078-3DE7CDAAC840">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 21:02:15 UTC</createdTime>
+<generatorID>48C17F1A-46C4-99B3-D7B9-55EAAAA4ADB5</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2BB0913B-0FA7-AE49-D0C5-60C6C4FB75C8" referredColumn="7CF01E37-D5A1-0DC6-E920-0D60805CCB8B"/>
+</associations>
+</Column>
+<Column name="idLinea1" id="AE8184C8-93B6-3A45-94A8-AA165FBCCC97">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 21:02:15 UTC</createdTime>
+<generatorID>1A6DAA3C-8BA9-AE3E-ED70-301B4A1051C4</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="idLinea2" id="D89ABA0A-5634-0DBC-BCDD-9588F57C9A89">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 21:02:15 UTC</createdTime>
+<generatorID>9C68FF1F-A445-0141-3950-812301D90911</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="08040696-5A7B-ED68-79EE-F1A32BB2D57D" name="Encuentro_PK">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:54:33 UTC</createdTime>
+<generatorID>9B5D302A-6324-44FA-3AE5-B38B92F81475</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C787E303-0682-B924-0F00-D3CB1F2CDB65"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="675DC961-C5AC-E195-F9DA-7A093E88C672" name="Encuentro_Pais_FK">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:54:33 UTC</createdTime>
+<generatorID>81AA7161-0A60-DF38-82CA-D3B53F1784AF</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6A96B436-4BBA-17C2-7F28-E9917D4D0A53"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1106DA80-F34F-AE02-BD31-B56C74FF92C3" name="Encuentro_Pais_FKv2">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:54:33 UTC</createdTime>
+<generatorID>92B1AD0D-CB14-3450-37D7-04E2BBC62543</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4679548C-47AF-B476-A914-ECC4133C2F90"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="206C0865-D92D-D378-B0B5-556C02046977" name="Encuentro_Estadio_FK">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:54:33 UTC</createdTime>
+<generatorID>5BBB9220-6CA4-AF10-FEF6-0C482136DB5D</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="81779927-B2A6-1511-1B0B-C32C0B23643B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="232C5804-231F-2D42-1076-21CD32BEDE1F" name="Encuentro_Fase_FK">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 21:02:15 UTC</createdTime>
+<generatorID>56173292-BA48-2E6C-B722-D782FE86266C</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D3B276A9-782B-4CCA-AADB-AD880518117E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7142E4C6-EB82-1A44-A6F9-AD4A2E7D05AE" name="Encuentro_Arbitro_FK">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 21:02:15 UTC</createdTime>
+<generatorID>00C55ED4-12A9-D60E-243C-38CC41B45498</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5041ABC3-79D8-5A34-8078-3DE7CDAAC840"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="898ECA55-0329-D8A6-1261-1862125EE5E7" containerWithKeyObject="B1162CB1-C15C-DE1B-370F-71E344F53354" localFKIndex="7671FF49-DC13-837A-EDB9-4A6E8439F062" name="Gol_ModoGol_FK">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 21:02:15 UTC</createdTime>
+<generatorID>BCC17F27-2892-8A28-FB95-E3CDC73EE677</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<referredTableLongName>ModoGol</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>D2C4BAB6-0011-F71C-101C-F09EA90197EC</referredTableID>
+<keyObject>6097297C-CD3F-D9DD-D70C-C3CBE4217F8A</keyObject>
+<referredKeyID>6097297C-CD3F-D9DD-D70C-C3CBE4217F8A</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>idModoGol</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

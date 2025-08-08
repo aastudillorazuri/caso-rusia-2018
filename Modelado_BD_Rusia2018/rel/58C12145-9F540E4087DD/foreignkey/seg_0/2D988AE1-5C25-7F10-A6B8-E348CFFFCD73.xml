@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="2D988AE1-5C25-7F10-A6B8-E348CFFFCD73" containerWithKeyObject="C2883231-F61D-6D7B-2558-2B11D5E0B04F" localFKIndex="232C5804-231F-2D42-1076-21CD32BEDE1F" name="Encuentro_Fase_FK">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 21:02:15 UTC</createdTime>
+<generatorID>56173292-BA48-2E6C-B722-D782FE86266C</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<referredTableLongName>Fase</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>20D24222-2146-4F6C-EEE1-1A316C3E9B3C</referredTableID>
+<keyObject>3F8D3CA4-D6D9-5E82-99C5-4A75CB148F9C</keyObject>
+<referredKeyID>3F8D3CA4-D6D9-5E82-99C5-4A75CB148F9C</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>idFase</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,114 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="CB94F0EF-CF3F-0103-A160-51D9A40C4E05" name="Gol">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:58:05 UTC</createdTime>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<engineerTo>
+<item key="58C12145-4AF1-78D3-2D00-9F540E4087DD" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="idGol" id="571B7FA6-BC67-15A4-4106-240484184EB7">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:58:12 UTC</createdTime>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<engineerTo>
+<item key="58C12145-4AF1-78D3-2D00-9F540E4087DD" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="minuto" id="6D0F74B4-3BDC-763D-5B11-263DDDE695A1">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:58:27 UTC</createdTime>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<engineerTo>
+<item key="58C12145-4AF1-78D3-2D00-9F540E4087DD" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dePenal" id="E0970558-F565-EB6A-2EEA-B5B5CCB62792">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:58:36 UTC</createdTime>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<engineerTo>
+<item key="58C12145-4AF1-78D3-2D00-9F540E4087DD" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT034</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="idJugador" id="FF149B4A-82C3-5AED-F124-3CAFD54AC046">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 21:00:23 UTC</createdTime>
+<generatorID>92085680-80C8-6D86-B54F-A1EDFF8087E0</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<engineerTo>
+<item key="58C12145-4AF1-78D3-2D00-9F540E4087DD" value="true"/>
+</engineerTo>
+<referedAttribute>FAEB9FD2-BD7E-3267-9957-D568EDA2967E</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="idModoGol" id="C6433C4E-1A73-D5C0-F23F-1F790AB2BB6B">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 21:01:02 UTC</createdTime>
+<generatorID>BCC17F27-2892-8A28-FB95-E3CDC73EE677</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<engineerTo>
+<item key="58C12145-4AF1-78D3-2D00-9F540E4087DD" value="true"/>
+</engineerTo>
+<referedAttribute>FDC61D7D-56D6-E5A7-F904-6B6083C2E24C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="idEncuentro" id="5F892FD5-14F1-5600-5C33-2CC9231E6144">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 21:12:54 UTC</createdTime>
+<generatorID>21FC00AF-31C4-E50B-0348-ADE92FD86D76</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<engineerTo>
+<item key="58C12145-4AF1-78D3-2D00-9F540E4087DD" value="true"/>
+</engineerTo>
+<referedAttribute>0027E9C2-6A04-1AE5-1C48-F1A98678682E</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="38027A73-C8F8-C9A9-EAA6-F6AAAEF06BF2" name="Gol PK">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:58:25 UTC</createdTime>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="58C12145-4AF1-78D3-2D00-9F540E4087DD" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>571B7FA6-BC67-15A4-4106-240484184EB7</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

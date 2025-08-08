@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="228DB72D-CE8C-6B37-DE05-6A3BE1C19C12" containerWithKeyObject="33FDBED1-2B5D-9BF9-4B02-00E6D08F5150" localFKIndex="780B1CEA-27B5-4515-C8C8-2289A12E5D26" name="Pais_Grupo_FK">
+<createdBy>RICHARD</createdBy>
+<createdTime>2024-05-09 20:54:33 UTC</createdTime>
+<generatorID>C9D47331-33ED-3C5D-878E-BE8D7837A710</generatorID>
+<ownerDesignName>Modelado_BD_Rusia2018</ownerDesignName>
+<referredTableLongName>Grupo</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>5355B5A1-2F95-FC84-C180-959714B332AF</referredTableID>
+<keyObject>359EDCED-F406-AA0B-8A9F-378F0EA2E741</keyObject>
+<referredKeyID>359EDCED-F406-AA0B-8A9F-378F0EA2E741</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>idGrupo</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>
